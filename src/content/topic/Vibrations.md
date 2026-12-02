@@ -1,5 +1,5 @@
 ---
-title: "Feel your body "
+title: "Feel with your body "
 date: 2026-12-01
 category: "Haptic research"
 excerpt: "  "
@@ -18,4 +18,6 @@ tags: ["haptic", "vibration"]
 ### Ref
 
 https://blisspot.com/blogs/the-vibration-analysis-frequency-chart/
+
 https://sparksfamilymedicine.com/emotions-and-vibrations/
+

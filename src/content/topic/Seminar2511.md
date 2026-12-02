@@ -12,14 +12,14 @@ tags: ["first question draft", "seminar"]
 https://www.tobs.ch/fr/now/article/musique-vibrante 
 
 [In lausanne they propose it ](https://www.sinfonietta.ch/gilets-vibrants/ )
-![gilet](image-1.png)
+![gilet](resources/image-1.png)
   
 - [Article about haptic cinema](https://journals.openedition.org/entrelacs/485?lang=en)
   
 Touch as a cinematic language and memory of the senses
 
 - [Blind Legend](https://tontonstudio.com/references/serious_games/a_blind_legend/)
-![blind legend](image.png)
+![blind legend](resources/image-14)
 
 ## First question draft : 
 How can a cinematic scene generate real-time haptic mapping to enrich the emotional experience for all audiences, including deaf and blind viewers ? 

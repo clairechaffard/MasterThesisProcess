@@ -29,7 +29,7 @@ Technology such as linear resonant actuators (LRA) and eccentric rotating mass (
 
 ### Button stimulation
  Apple Force Touch trackpad. Buttons can use haptic and audio feedback to mimic the feeling of a mechanical pressure pad under your finger.
- ![track ](image-2.png)
+ ![track ](resources/image-15.png)
 
  https://www.pocket-lint.com/laptops/news/apple/133176-what-is-force-touch-apple-s-haptic-feedback-technology-explained/
 

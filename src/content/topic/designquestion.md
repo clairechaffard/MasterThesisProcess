@@ -53,7 +53,7 @@ Investigating this matters because existing accessibility tools (such as subtitl
 3. Make the phenomenon specific enough to investigate 
    
 
-Key concepts  -- What must you define ? -- What/Who could you observe, interview or document ? 
+For each Key concepts  -- What must you define ? -- What/Who could you observe, interview or document ? 
 
 **Haptic**
 - What kinds of Haptic should I focus on ? 4 kinds of haptic: modalities—vibration, button stimulation, thermal, and kinesthetic. 
@@ -74,9 +74,43 @@ Key concepts  -- What must you define ? -- What/Who could you observe, interview
 - Interview  deaf, blind people to know their pov about this subject 
 
 Be less technichal and get example about movies cinema storytelling 
+ 
+
+--- 
+
+1. Haptics 
+- The distinction between commercial, action-driven mechanical vibrations (D-BOX/4DX) and subtle, narrative-driven vibrations transmitted through the body (haptic vests, textiles).
+Bodily sensation: ergonomics (hands vs. torso/collarbones), intensity and pacing to avoid sensory desensitisation or fatigue, and tactile resonance.
+  
+- Document existing body-immersion devices (Woojer/SubPac vests used for symphonic concert, and VR jackets such as Disney's Force Jacket).
+
+Interview users (both hearing and deaf participants) about how they perceive vibration intensity and where they feel vibrations on their bodies.
+
+2. Storytelling (Specific Case Study)
+- Focus on a specific type of scene within the genres of intimate drama / atmospheric tension. 
+The concept of the haptic image TODO RESEARCH 
+
+- Break down scenes movies to identify the vibrational anchor points (when, where vibrations should begin)
+
+3. Body emotion
+- Body emotion pain chart. Where we feel ? 
+- Interview: annotate a human-body silhouette to indicate where and how they experienced the emotion.
+
+1. Inclusive 
+- search on current cinema accessibility tools: subtitles and audio description convey narrative information but may distract viewers, potentially taking attention away from the emotional experience itself.
+
+- Interview deaf, blind, audience members about their frustrations and experiences in cinemas
+- Observe audience feedback from inclusive screenings or concerts
 
 
 
+--- 
 
-## Ref of the day : 
-https://helenafairfax.com/2013/09/27/the-seven-basic-plots-and-your-favourite-films/
+QUESTION : 
+How haptic vibrations physically and emotionally touch viewers from a storytelling perspective, and how they shape the perception of narrative tension and emotion ? 
+
+--- 
+embodiement 
+
+haptic pattern and emotion 
+

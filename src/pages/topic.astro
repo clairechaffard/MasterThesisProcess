@@ -7,7 +7,7 @@ const base = import.meta.env.BASE_URL.endsWith('/')
   : `${import.meta.env.BASE_URL}/`;
 const entries = (await getCollection('topic')).sort((a, b) => b.data.date.valueOf() - a.data.date.valueOf());
 ---
-<MainLayout title="Designing the question">
+<MainLayout title="Designing the question" background="topic">
   <section class="page-intro">
     <p class="eyebrow">01 / Research topic  process </p>
     <h1>Designing the question<span>  :] </span></h1>

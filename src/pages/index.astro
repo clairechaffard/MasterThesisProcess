@@ -11,7 +11,7 @@ const refs = (await getCollection('references')).slice(0,3);
 const topics = (await getCollection('topic')).sort((a,b) => b.data.date.valueOf() - a.data.date.valueOf()).slice(0,3);
 
 ---
-<MainLayout>
+<MainLayout background="home">
   <section class="hero">
     <p class="eyebrow">2026-2027</p>
     <h1>Master's thesis<br/><em class="hero-subtitle"> Claire's Journey in Media Design </em></h1>

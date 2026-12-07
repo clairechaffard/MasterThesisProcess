@@ -1,7 +1,11 @@
 ---
 import Navigation from './Navigation.astro';
 import '../styles/global.css';
-const { title = 'Claire Chaffard • Master Thesis' } = Astro.props;
+interface Props {
+  title?: string;
+  background?: 'home' | 'about' | 'archive' | 'moodboards' | 'references' | 'topic';
+}
+const { title = 'Claire Chaffard • Master Thesis', background = 'archive' } = Astro.props;
 ---
 <!doctype html>
 <html lang="en">
@@ -11,7 +15,7 @@ const { title = 'Claire Chaffard • Master Thesis' } = Astro.props;
     <meta name="description" content="Claire working on her master thesis " />
     <title>{title}</title>
   </head>
-  <body>
+  <body class={`page--${background}`}>
     <Navigation />
     <main><slot /></main>
     <footer class="site-footer">

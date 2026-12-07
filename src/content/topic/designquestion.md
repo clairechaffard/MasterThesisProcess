@@ -96,7 +96,7 @@ The concept of the haptic image TODO RESEARCH
 - Body emotion pain chart. Where we feel ? 
 - Interview: annotate a human-body silhouette to indicate where and how they experienced the emotion.
 
-1. Inclusive 
+4. Inclusive 
 - search on current cinema accessibility tools: subtitles and audio description convey narrative information but may distract viewers, potentially taking attention away from the emotional experience itself.
 
 - Interview deaf, blind, audience members about their frustrations and experiences in cinemas
@@ -110,7 +110,7 @@ QUESTION :
 How haptic vibrations physically and emotionally touch viewers from a storytelling perspective, and how they shape the perception of narrative tension and emotion ? 
 
 --- 
-embodiement 
+DO research on : embodiement 
 
-haptic pattern and emotion 
+Focus on ? haptic pattern and emotion  
 

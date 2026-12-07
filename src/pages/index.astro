@@ -20,21 +20,21 @@ const topics = (await getCollection('topic')).sort((a,b) => b.data.date.valueOf(
   </section>
 
   <section class="section-block">
-    <div class="section-heading"><p class="eyebrow">01 / Designing the question</p><a href={`${base}topic/`}>See the process +</a></div>
+    <div class="section-heading"><p class="eyebrow">01 / Talking about THE Topic</p><a href={`${base}topic/`}>See the process +</a></div>
     <div class="card-grid">
       {topics.map((entry) => <EntryCard title={entry.data.title} href={`${base}topic/${entry.slug}`} meta={`${entry.data.category} · ${entry.data.date.toLocaleDateString('en-GB')}`} excerpt={entry.data.excerpt} />)}
     </div>
   </section>
 
   <section class="section-block">
-    <div class="section-heading"><p class="eyebrow">02 / Recent writing</p><a href={`${base}notes`}>All notes +</a></div>
+    <div class="section-heading"><p class="eyebrow">02 / Notebook </p><a href={`${base}notes`}>All notes +</a></div>
     <div class="card-grid">
       {notes.map((entry) => <EntryCard title={entry.data.title} href={`${base}notes/${entry.slug}`} meta={`${entry.data.category} · ${entry.data.date.toLocaleDateString('en-GB')}`} excerpt={entry.data.excerpt} />)}
     </div>
   </section>
 
   <section class="section-block">
-    <div class="section-heading"><p class="eyebrow">03 / Collected references</p><a href={`${base}references`}>All references +</a></div>
+    <div class="section-heading"><p class="eyebrow">03 / Library of references</p><a href={`${base}references`}>All references +</a></div>
     <div class="card-grid">
       {refs.map((entry) => <EntryCard title={entry.data.title} href={`${base}references/${entry.slug}`} meta={entry.data.kind} excerpt={entry.data.note} />)}
     </div>

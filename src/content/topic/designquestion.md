@@ -110,7 +110,29 @@ QUESTION :
 How haptic vibrations physically and emotionally touch viewers from a storytelling perspective, and how they shape the perception of narrative tension and emotion ? 
 
 --- 
+
+
+Feedback : 
+
+
 DO research on : embodiement 
 
 Focus on ? haptic pattern and emotion  
 
+
+---
+
+Embodiment is a noun that means a person, thing, or action that clearly represents or gives concrete form to an idea, quality, or feeling, or the state of being in a body
+
+
+--- 
+
+Haptic pattern are not generated at random, the can be seen as a direct tactile translation of the structure and emotional tone of the storytelling.
+
+Much like a composer who writes a film score based on the narrative, as an experience designer will compose vibration patterns by drawing directly from the events unfolding within the story.
+
+---
+
+I want to understand how narrative haptic patterns evoke embodiment and emotional resonance to deepen cinematic immersion for all audiences, including deaf, blind, and hearing viewers.
+
+how tactile vibrations can be structured as a subtle, narrative-driven language—translating cinematic emotion, atmosphere, and pacing into bodily sensations to create an inclusive moviegoing experience

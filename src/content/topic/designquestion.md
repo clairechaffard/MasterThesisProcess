@@ -133,6 +133,6 @@ Much like a composer who writes a film score based on the narrative, as an exper
 
 ---
 
-I want to understand how narrative haptic patterns evoke embodiment and emotional resonance to deepen cinematic immersion for all audiences, including deaf, blind, and hearing viewers.
+I want to understand how narrative haptic patterns evoke emotional resonance to deepen cinematic immersion for all audiences, including deaf, blind, and hearing viewers.
 
 how tactile vibrations can be structured as a subtle, narrative-driven language—translating cinematic emotion, atmosphere, and pacing into bodily sensations to create an inclusive moviegoing experience

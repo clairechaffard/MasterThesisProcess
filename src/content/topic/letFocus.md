@@ -2,7 +2,7 @@
 title: "Preparation jury"
 date: 2026-12-05
 category: "first sektch of presentation"
-excerpt: "  "
+excerpt: "Here my first version to what i want to present to the jury about this designing question classes"
 tags: ["presentation", "resume", "designing question"]
 ---
 
@@ -11,24 +11,29 @@ Feeling the movie: The emotional impact of haptic vibrations on storytelling
 
 ## Research question :
 
-How can haptic vibrations physically and emotionally affect viewers, and how can they shape the perception of the storytellig tension and emotions ?
+###### Old version : How can haptic vibrations physically and emotionally affect viewers, and how can they shape the perception of the storytellig tension and emotions ?
+
+New version : 
+#### How do haptic patterns influence viewers' emotional engagement and sense of embodiment during cinematic storytelling?
 
 ## One-sentence summary of your research focus :
 
-This research explores how haptic vibrations can become a storytelling medium, engaging viewers physically and emotionally while shaping their perception and experience of cinematic scenes.
+This research focus on how haptic patterns can become part of the cinematic language, influencing the viewer's emotional engagement and bodily experience.
 
 ## Short paragraph explaining what you want to investigate and why :
 
-I want to investigate how haptic vibrations can emotionally affect viewers and influence the way they perceive and experience cinematic scenes.
+I want to investigate how haptic patterns can influence the way viewers emotionally and physically experience cinematic storytelling.
 
-My goal is to understand how vibrations can connect with human emotions and deepen the viewer's sense of embodiment within a movie.
-Are the emotions we experience while watching a movie entirely subjective, or can they be intentionally shaped by the movie's director ? Could haptic feedback become another tool through which directors guide the audience's emotional experience?
+I want to understand how people perceive, interpret and respond to vibration, and how these sensations can contribute to their emotional engagement with a movie.
+
+I am interested in the concept of embodiment and the relationship between the body and cinematic experiences. Could haptic sensations strengthen the viewer's connection to a character, a scene or a narrative event ?
+
+Could the body become another medium through which a story is experienced? 
 
 I also want to better understand how physical haptic vibrations work and how our bodies perceive and interpret them. As a deaf person, my personal experience has made me particularly sensitive to vibrations and aware of their importance as a way of experiencing and interpreting the world.
 
 I want to explore how tactile vibrations can go beyond simply translating music or sound into physical sensations and become a structured narrative language for cinema. 
-An experience where everyone can participate, feel and be part of the movie, imagine a more inclusive cinema experience where deaf, blind and hearing audiences can all connect with the same story through different sensory pathways
-
+An experience where everyone can participate, feel and be part of the movie, how cinema could offer more inclusive sensory experiences, allowing deaf, blind and hearing audiences to engage with the same story through different sensory pathways.
 
 ## your key references : 
 1. gilet haptique designed for musical experience : **SENSIMUS**
@@ -41,12 +46,15 @@ Can physical sensations create a shared emotional experience between people who 
 https://telanganatoday.com/apple-debuts-worlds-first-haptic-movie-trailer-for-brad-pitts-f1-film
 https://www.youtube.com/shorts/ZtEejhrzY9I
 
-3. Physical sensations associated with emotions  
+3. emBODY tool : Physical sensations associated with emotions  
 https://lindabishopp.co.uk/physical-sensations-associated-with-emotions/
 How are emotions connected to physical sensations ?
 Can vibrations reproduce, amplify or trigger some of these bodily responses ?
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3896150
+![alt text](image-2.png)
 
-4. haptic device designed for vr experience 
+
+1. haptic device designed for vr experience 
 https://immersive-display.com/nl/blog/haptic-technology-the-best-devices-for-virtual-reality-b37.html
 https://www.311institute.com/disneys-latest-vr-jacket-lets-gamers-feel-the-force/
 

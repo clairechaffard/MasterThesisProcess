@@ -16,14 +16,6 @@ a:hover{opacity:.62}
 .site-header{padding:24px 5vw;display:flex;justify-content:space-between;align-items:center;gap:24px;border-bottom:1px solid #d9d7cf}
 .wordmark{font-size:13px;font-weight:700;letter-spacing:.08em}.wordmark span{font-size:10px;font-weight:400;color:#777}
 nav{display:flex;gap:22px;flex-wrap:wrap}nav a,.eyebrow,.site-footer,.read-link,.section-heading>a{font-size:10px;letter-spacing:.04em}
-nav a.nav-topic{position:relative;padding:8px 12px;border:1px solid #ffb9e3;border-radius:999px;color:#fff;background:linear-gradient(120deg,#ff4ca8 0%,#dc3fff 42%,#6a8cff 72%,#69e7ff 100%);background-size:220% 100%;box-shadow:0 0 6px #ff63c3,0 0 14px rgba(255,76,168,.95),0 0 28px rgba(110,132,255,.75),0 0 44px rgba(105,231,255,.38);text-shadow:0 0 5px rgba(255,255,255,.95),0 0 10px rgba(255,255,255,.55);overflow:hidden;transition:transform .18s ease,box-shadow .18s ease,filter .18s ease;animation:topic-neon 4s ease-in-out infinite alternate}
-nav a.nav-topic::before{content:'';position:absolute;top:-90%;left:-55%;width:38%;height:280%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.95),transparent);transform:rotate(24deg);animation:topic-sparkle 2.6s ease-in-out infinite}
-nav a.nav-topic::after{content:'✦';position:absolute;right:-1px;top:-6px;font-size:8px;color:#fff;text-shadow:0 0 5px #fff,0 0 10px #ffb9e3;animation:topic-star 1.8s ease-in-out infinite}
-nav a.nav-topic:hover{opacity:1!important;transform:translateY(-2px) scale(1.04);filter:saturate(1.25);box-shadow:0 0 8px #fff,0 0 18px #ff63c3,0 0 34px rgba(255,76,168,1),0 0 58px rgba(105,231,255,.72)}
-nav a.nav-topic--active{border-color:#fff;box-shadow:0 0 7px #fff,0 0 16px #ff63c3,0 0 32px rgba(255,76,168,1),0 0 48px rgba(105,231,255,.7),inset 0 0 9px rgba(255,255,255,.48)}
-@keyframes topic-sparkle{0%,55%{left:-55%}100%{left:125%}}
-@keyframes topic-neon{0%{background-position:0% 50%;filter:brightness(.96)}100%{background-position:100% 50%;filter:brightness(1.12)}}
-@keyframes topic-star{0%,100%{opacity:.45;transform:scale(.7) rotate(0)}50%{opacity:1;transform:scale(1.15) rotate(35deg)}}
 main{width:min(1120px,90vw);margin:0 auto}
 .hero{padding:13vh 0 11vh}
 .eyebrow{color:#777;text-transform:uppercase}

@@ -14,6 +14,11 @@ a:hover{opacity:.62}
 .site-header{padding:24px 5vw;display:flex;justify-content:space-between;align-items:center;gap:24px;border-bottom:1px solid #d9d7cf}
 .wordmark{font-size:13px;font-weight:700;letter-spacing:.08em}.wordmark span{font-size:10px;font-weight:400;color:#777}
 nav{display:flex;gap:22px;flex-wrap:wrap}nav a,.eyebrow,.site-footer,.read-link,.section-heading>a{font-size:10px;letter-spacing:.04em}
+nav a.nav-topic{position:relative;padding:7px 10px;border:1px solid #df72a6;border-radius:999px;color:#fff;background:linear-gradient(120deg,#c45b3d 0%,#e06aa6 48%,#b58cff 100%);box-shadow:0 0 8px rgba(224,106,166,.72),0 0 16px rgba(181,140,255,.42);text-shadow:0 1px 2px rgba(88,35,74,.35);overflow:hidden;transition:transform .18s ease,box-shadow .18s ease}
+nav a.nav-topic::before{content:'';position:absolute;top:-70%;left:-35%;width:35%;height:240%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.75),transparent);transform:rotate(24deg);animation:topic-sparkle 3.2s ease-in-out infinite}
+nav a.nav-topic:hover{opacity:1!important;transform:translateY(-2px);box-shadow:0 0 10px rgba(224,106,166,.9),0 0 22px rgba(181,140,255,.65)}
+nav a.nav-topic--active{border-color:#fff;box-shadow:0 0 11px rgba(224,106,166,1),0 0 24px rgba(181,140,255,.8),inset 0 0 8px rgba(255,255,255,.35)}
+@keyframes topic-sparkle{0%,65%{left:-45%}100%{left:115%}}
 main{width:min(1120px,90vw);margin:0 auto}
 .hero{padding:13vh 0 11vh}
 .eyebrow{color:#777;text-transform:uppercase}

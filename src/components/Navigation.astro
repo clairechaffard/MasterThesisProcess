@@ -10,12 +10,21 @@ const links = [
   { href: `${base}references`, label: 'References' },
   { href: `${base}moodboards`, label: 'Moodboards' },
   { href: `${base}about`, label: 'About' },
-  
 ];
+
+const isTopicPage = Astro.url.pathname.includes('/topic');
 ---
 <header class="site-header">
   <a class="wordmark" href={base}>Claire Chaffard<span> / MASTER THESIS </span></a>
   <nav aria-label="Main navigation">
-    {links.map((link) => <a href={link.href}>{link.label}</a>)}
+    {links.map((link) => (
+      <a
+        href={link.href}
+        class:list={{ 'nav-topic': link.label === 'Topic', 'nav-topic--active': link.label === 'Topic' && isTopicPage }}
+        aria-current={link.label === 'Topic' && isTopicPage ? 'page' : undefined}
+      >
+        {link.label}
+      </a>
+    ))}
   </nav>
 </header>

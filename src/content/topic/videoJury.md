@@ -89,16 +89,19 @@ Provides the theoretical framework to critique action-heavy haptics (D-BOX) and 
 Analyzes how physical mechanics and movement choices in interactive design generate empathy, emotional resonance, and deep attachment to characters. 
 
 
+--- 
+--- 
 
-# Video script 
 
-## Part 01 : Intro 
+# Slides presentation 
+
+## Part 01 : Intro             
 - What makes a movie unforgettable ?
 - Is it the image ? The sound ? The music ? The way a character looks at us. The tension in their voice. The silence before something happens.
 - Cinema is an experience that goes beyond simply watching a screen.
 - But **WHAT IF YOU COULD FEEL A MOVIE ?**
 
-## Part 02 : haptic technologies, physicals experiences 
+## Part 02 : haptic technologies, physicals experiences  50 s 
 - Technology is already exploring ways to bring physical sensations into audiovisual experiences.
 - We can already experience haptic feedback in our everyday lives, through video game controllers or even our smartphones.
 - Apple introduced a special haptic trailer for the F1 movie, where vibrations accompany the intensity of cinematic action.
@@ -108,16 +111,16 @@ Analyzes how physical mechanics and movement choices in interactive design gener
 - I want to investigate how physical vibrotactile patterns influence the way viewers perceive, interpret, and connect bodily with cinematic characters and narrative events.
 - I am interested in the concept of embodiment and the relationship between the body and cinematic experiences. 
 
-## Part 03: embodiement 
+## Part 03: embodiement    34 s         
 - Other projects are exploring how wearable technologies can translate virtual interactions into physical feedback. 
 - For example, Disney's Force Jacket explores how pressure and tactile sensations can recreate physical events within virtual reality.
 - Physical sensations can influence how we perceive our own bodies. 
 - Research in virtual reality explores how vibrotactile feedback can reinforce the sensation of walking, even when the body remains physically still.
-- The concept of embodiment and the relationship between the body and cinematic experiences is really something itneresting and what we should focus on too. 
+- The concept of embodiment and the relationship between the body and cinematic experiences is really something itneresting and what I should focus on too. 
   
 - Could similar principles help viewers feel more connected to a character on screen ?
 
-## Part 04 : Rethinking storytelling 
+## Part 04 : Rethinking storytelling   42 s 
 
 - In The Carrier Bag Theory of Fiction, Ursula K. Le Guin proposes an alternative way of thinking about storytelling. Rather than focusing on heroic action and conflict, she presents storytelling as a way of holding together life, relationships and subtle human connections. This perspective inspires me to rethink haptics beyond action-oriented effects, such as those found in 4DX experiences, and explore vibrations as a way of communicating character intimacy and emotional presence.
 
@@ -128,7 +131,7 @@ These ideas raise another possibility:
 - Could the body become another medium through which a story is experienced ? 
 - I aim to understand how physical vibrations can strengthen emotional attachement to a narrative. 
   
-## Part 05 :  How do we actually feel emotions ? and Where 
+## Part 05 :  How do we actually feel emotions ? and Where      27 s 
 - The emBODY project explores how different emotions are associated with distinct bodily sensations. Fear, happiness, sadness and excitement are not only psychological experiences. They are also experienced physically.
 - I want to understand how people perceive, interpret and respond to vibration, and how these sensations can contribute to their emotional engagement with a movie. Could vibrations reproduce, amplify or evoke some of these bodily responses ?
 Could they help communicate the emotional state of a character or reinforce the tension of a scene?
@@ -136,7 +139,7 @@ Could they help communicate the emotional state of a character or reinforce the 
   
 What if vibrations could become part of the language of cinema itself?"
 
-## Part 06 : Intentions  : a different way to experience cinema 
+## Part 06 : Intentions  : a different way to experience cinema 30 s 
 
 - I want to better understand how physical haptic vibrations work and how our bodies perceive and interpret them. 
 - As a deaf person, my personal experience has made me particularly sensitive to vibrations and aware of their importance as a way of experiencing and interpreting the world.
@@ -165,3 +168,63 @@ New version :
 
 This research focus on how vibrotactile patterns can become part of the cinematic language, influencing viewers' emotional engagement and bodily experience to deepen their connection with characters and stories. 
 
+
+
+--- 
+# Video Teaser script : 
+--- 
+
+
+## Part 1 : accroche 
+- What makes a movie unforgettable ?
+  
+- Is it the image ? 
+- The sound ? 
+- The music ? 
+- The way a character looks at us. 
+- The tension in their voice. 
+- The silence before something happens.
+
+
+- Cinema is more than just watching 
+- But **WHAT IF YOU COULD FEEL A MOVIE ?**
+
+## Part 2 : vibration sensation = expereince haptic feedback 
+- What if you could feel the intensity of an F1 race movie ? -> F1 trailer haptic 
+- what if you could feel music ? -> sensimus 
+
+## Part 3 : embodiement 
+What if the boundary between your body and the character's body becaome less clear ? 
+- What if you could walk with your character -> VR embodiment research
+- what if you could feel what your character feels ? -> disney jacket force
+
+From watching a character to feeling with them 
+
+## Part 4 : Rethinking storytelling 
+- Storytelling are not only action
+- running 
+- fighting
+- explosions 
+- it's also emtotions
+- human connections
+- intimacy
+- love 
+- fear 
+
+What if vibrations could tell a story ?  
+
+## Part 5 : 
+- How do we physically experience emotions ? 
+- Where do we feel fear ? 
+- Happiness ?
+- Sadness ?
+- What if emotions could be transleted into physical sensations ? 
+- What if vibrations could evoke them ? 
+-> emBODY
+
+## Part 7 : REVEAL : 
+
+All theses questions all leading to ONE question 
+BOUM [explosion] :  How do haptic modalities—vibration patterns strengthen the viewer's sense of embodiment and his connection to a character, scene during cinematic storytelling ? 
+
+Feeling the movie: Haptic vibrations patterns and embodied connection in Cinema storytelling.

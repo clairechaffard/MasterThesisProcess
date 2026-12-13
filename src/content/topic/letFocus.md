@@ -74,3 +74,19 @@ I can try to present my work through a video kind of a short cinematic trailer o
 The idea is to create a real short experience that demonstrates why I believe haptic technology deserves to be explored further in cinema. 
 
 The video could demonstrate how haptic feedback can reinforce narrative tension, translate emotional moments into physical sensations and create a deeper connection between the viewer and the movie.
+
+---
+---
+
+Feedback : 
+
+https://www.terrestres.org/wp-content/uploads/2025/12/LeGuin_TheorieFictionPanier.pdf
+
+
+possibility to narrow down : haptic with vibration 
+connection with character instead of emotional engagement 
+
+miss storytelling reference 
+thaat haptic can bring not only action 
+
+idea of ref : How games move us, emotion by design - by Katherine Isbister

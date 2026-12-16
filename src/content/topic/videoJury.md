@@ -7,6 +7,10 @@ tags: ["designing question", " "]
 ---
 # Research framework
 
+## LINK TO THE PRESENTATION
+https://docs.google.com/presentation/d/1KMoiKZzSD2kkS6XvRz1R4Z1ob5WQcDq7-duzXIuI9qI/edit?usp=sharing
+
+
 ## Title : 
 Feeling the movie: Haptic vibrations patterns and embodied connection in Cinema storytelling.
 

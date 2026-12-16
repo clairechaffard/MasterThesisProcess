@@ -183,7 +183,6 @@ This research focus on how vibrotactile patterns can become part of the cinemati
 - The music ? 
 - The way a character looks at us. 
 - The tension in their voice. 
-- The silence before something happens.
 
 
 - Cinema is more than just watching 
@@ -201,13 +200,11 @@ What if the boundary between your body and the character's body becaome less cle
 From watching a character to feeling with them 
 
 ## Part 4 : Rethinking storytelling 
-- Storytelling are not only action
+- Storytelling are not only about action
 - running 
-- fighting
 - explosions 
-- it's also emtotions
+- but also emotions 
 - human connections
-- intimacy
 - love 
 - fear 
 
@@ -215,7 +212,7 @@ What if vibrations could tell a story ?
 
 ## Part 5 : 
 - How do we physically experience emotions ? 
-- Where do we feel fear ? 
+- Where would we feel fear ? 
 - Happiness ?
 - Sadness ?
 - What if emotions could be transleted into physical sensations ? 
